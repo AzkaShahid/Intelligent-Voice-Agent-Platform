@@ -1,0 +1,62 @@
+:root {
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: #e7edf5;
+  background: #0d121c;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --background: #0d121c;
+  --panel: #151e2b;
+  --border: #293647;
+  --text: #e7edf5;
+  --muted: #91a2b8;
+  --accent: #5eead4;
+  --amber: #e7b76c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+::selection {
+  background: #0f766e;
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #35465b;
+  border-radius: 8px;
+}

@@ -1,0 +1,43 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+
+data/audio/
+data/conversations/
+
+*.wav
+*.mp3
+*.tmp
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private runtime data
+data/audio/
+data/conversations/
+data/business_events/
+
+# Frontend
+node_modules/
+dist/
+
+# Models and logs
+models/
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

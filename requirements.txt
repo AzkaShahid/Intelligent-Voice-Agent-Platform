@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+faster-whisper
+sounddevice
+numpy
+scipy
+pyttsx3
+httpx
+python-dotenv
+pydantic
+pytest
+webrtcvad-wheels
+websockets
+twilio
+python-multipart
